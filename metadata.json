@@ -1,0 +1,5 @@
+{
+  "name": "CYBER SERVICE STATION",
+  "description": "Next-generation neural diagnostic terminal. Professional vehicle system analysis with real-time scanning, voice integration, and market impact evaluation.",
+  "requestFramePermissions": ["microphone", "camera"]
+}
